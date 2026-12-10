@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.flowforge-workspaces/
+.env
+.env.*
+!.env.example
+*.log

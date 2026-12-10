@@ -1,0 +1,212 @@
+.pay-container {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.pay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.pay-header h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.pay-header p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.pay-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.pay-kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  display: grid;
+  gap: 0.35rem;
+  box-shadow: var(--shadow-card);
+}
+
+.pay-kpi-card span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pay-kpi-card strong {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.pay-form-card,
+.pay-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 1.35rem;
+  box-shadow: var(--shadow-card);
+}
+
+.pay-form-card h3 {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+}
+
+.pay-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.pay-field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.pay-field span {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.pay-field input,
+.pay-field select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+
+.pay-field-full {
+  grid-column: 1 / -1;
+}
+
+.pay-form-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.pay-toolbar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.pay-toolbar input,
+.pay-toolbar select {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+
+.pay-table-wrap {
+  overflow-x: auto;
+}
+
+.pay-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.pay-table th {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 0.7rem 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.pay-table td {
+  padding: 0.85rem 0.75rem;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: middle;
+}
+
+.pay-member-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.pay-member-id {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.pay-amount {
+  font-weight: 700;
+}
+
+.pay-status-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+}
+
+.pay-paid {
+  background: var(--accent-soft);
+  color: var(--accent-soft-text);
+}
+
+.pay-pending {
+  background: rgba(245, 158, 11, 0.18);
+  color: #d97706;
+}
+
+.pay-failed {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+.pay-refunded {
+  background: var(--bg-surface-subtle);
+  color: var(--text-muted);
+}
+
+.pay-actions-col {
+  text-align: right;
+}
+
+.pay-actions-cell {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.45rem;
+}
+
+.pay-empty {
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .pay-form-grid,
+  .pay-toolbar {
+    grid-template-columns: 1fr;
+  }
+}
