@@ -11,6 +11,7 @@ import { AttendancePage } from "./AttendancePage";
 import { EquipmentManagementPage } from "./EquipmentManagementPage";
 import { MembersManagementPage } from "./MembersManagementPage";
 import { PaymentPage } from "./PaymentPage";
+import { ProfilePage } from "./ProfilePage";
 import { ReportsPage } from "./ReportsPage";
 import { SettingsPage } from "./SettingsPage";
 import { TrainersManagementPage } from "./TrainersManagementPage";
@@ -31,6 +32,7 @@ type DashboardTab =
   | "payments"
   | "reports"
   | "users"
+  | "profile"
   | "settings";
 
 export function DashboardPage({ session, onSignOut }: DashboardPageProps) {
@@ -172,6 +174,14 @@ export function DashboardPage({ session, onSignOut }: DashboardPageProps) {
           </button>
           <button
             type="button"
+            className={`dash-nav-tab ${activeTab === "profile" ? "is-active" : ""}`}
+            aria-current={activeTab === "profile" ? "page" : undefined}
+            onClick={() => setActiveTab("profile")}
+          >
+            Profile
+          </button>
+          <button
+            type="button"
             className={`dash-nav-tab ${activeTab === "settings" ? "is-active" : ""}`}
             aria-current={activeTab === "settings" ? "page" : undefined}
             onClick={() => setActiveTab("settings")}
@@ -211,6 +221,8 @@ export function DashboardPage({ session, onSignOut }: DashboardPageProps) {
           <ReportsPage token={session.token} />
         ) : activeTab === "users" ? (
           <UserManagementPage token={session.token} currentUserId={session.user.id} />
+        ) : activeTab === "profile" ? (
+          <ProfilePage token={session.token} />
         ) : activeTab === "settings" ? (
           <SettingsPage token={session.token} />
         ) : (
