@@ -5,6 +5,7 @@ import { dashboardRouter } from "./routes/dashboardRoutes";
 import { equipmentRouter } from "./routes/equipmentRoutes";
 import { memberRouter } from "./routes/memberRoutes";
 import { paymentRouter } from "./routes/paymentRoutes";
+import { profileRouter } from "./routes/profileRoutes";
 import { reportRouter } from "./routes/reportRoutes";
 import { settingsRouter } from "./routes/settingsRoutes";
 import { trainerRouter } from "./routes/trainerRoutes";
@@ -20,6 +21,7 @@ export function createApp() {
   });
 
   app.use("/api/auth", authRouter);
+  app.use("/api/profile", profileRouter);
   app.use("/api/dashboard", dashboardRouter);
   app.use("/api/users", userRouter);
   app.use("/api/members", memberRouter);
